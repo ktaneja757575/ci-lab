@@ -10,6 +10,7 @@ jobs:
       - name : Show Context
         run: |
           echo "repo: ${{github.repository}}"
+          exit 1 
           echo "ref: ${{github.ref}}"
           echo "sha: ${{github.sha}}"
           ls -la 
